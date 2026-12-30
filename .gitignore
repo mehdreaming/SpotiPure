@@ -1,0 +1,22 @@
+# Build outputs & binaries
+build/
+dist/
+pulled_apks/
+*.apk
+*.apks
+*.idsig
+*.dex
+
+# Signing keys & local secrets
+*.keystore
+*.jks
+*.p12
+local.properties
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+*.iml
